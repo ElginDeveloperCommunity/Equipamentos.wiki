@@ -12,7 +12,7 @@ Para configurar o leitor EL250 para uma COM emulada, siga os passos abaixo
 
 ![image](https://github.com/ElginDeveloperCommunity/Equipamentos/assets/19579349/b067e870-3a06-4e55-ad5b-5b76e05e0e8c)
 
-5 - Clique Aqui, e baixe o app para instalação do driver CORRETO de COM emulada
+5 - [Clique Aqui](https://github.com/ElginDeveloperCommunity/Equipamentos/blob/master/Elgin/Leitores%20de%20M%C3%A3o/EL250/Drivers/UsbVirtualCommSetup_v1.1.2_EN_ELGIN.zip), e baixe o app para instalação do driver CORRETO de COM emulada
 
 6 - Após baixar e extrair, execute o programa (arquitetura de acordo com o computador) como administrador
 
